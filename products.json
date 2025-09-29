@@ -1,0 +1,138 @@
+{
+  "Coleiras": [
+    {
+      "id": "col-sunset",
+      "name": "Coleira Boho 'Sunset'",
+      "price": 29.9,
+      "desc": "Cores quentes inspiradas no fim de tarde.",
+      "style": "Fashion",
+      "image": "assets/img/col-sunset.png"
+    },
+    {
+      "id": "col-olive",
+      "name": "Coleira Boho 'Olive'",
+      "price": 29.9,
+      "desc": "Verde oliva boho, suave e elegante.",
+      "style": "Fashion",
+      "image": "assets/img/col-olive.png"
+    },
+    {
+      "id": "col-sand",
+      "name": "Coleira Boho 'Sand'",
+      "price": 29.9,
+      "desc": "Tons areia para um look clean.",
+      "style": "Fashion",
+      "image": "assets/img/col-sand.png"
+    },
+    {
+      "id": "col-terra",
+      "name": "Coleira Boho 'Terra'",
+      "price": 34.9,
+      "desc": "Paracord Strong para aventuras.",
+      "style": "Strong",
+      "image": "assets/img/col-terra.png"
+    }
+  ],
+  "Trelas": [
+    {
+      "id": "trl-urban",
+      "name": "Trela 'Urban' (curta)",
+      "price": 22.9,
+      "desc": "Controle confortável para cidade.",
+      "style": "Urban",
+      "image": "assets/img/trl-urban.png"
+    },
+    {
+      "id": "trl-journey",
+      "name": "Trela 'Journey' (1,20 m)",
+      "price": 24.9,
+      "desc": "Passeios longos com conforto.",
+      "style": "Passeio",
+      "image": "assets/img/trl-journey.png"
+    },
+    {
+      "id": "trl-duo",
+      "name": "Trela 'Duo' (para 2 cães)",
+      "price": 32.9,
+      "desc": "Caminhadas com dupla alegria.",
+      "style": "Dupla",
+      "image": "assets/img/trl-duo.png"
+    },
+    {
+      "id": "trl-ocean",
+      "name": "Trela 'Ocean' (Strong)",
+      "price": 27.9,
+      "desc": "Paracord forte, leve e resistente.",
+      "style": "Strong",
+      "image": "assets/img/trl-ocean.png"
+    }
+  ],
+  "Conjuntos": [
+    {
+      "id": "set-soulmates",
+      "name": "Conjunto 'Soulmates'",
+      "price": 49.9,
+      "desc": "Coleira + pulseira a condizer.",
+      "style": "Dono & Cão",
+      "image": "assets/img/set-soulmates.png"
+    },
+    {
+      "id": "set-forest",
+      "name": "Conjunto 'Forest'",
+      "price": 54.9,
+      "desc": "Verdes profundos boho chic.",
+      "style": "Dono & Cão",
+      "image": "assets/img/set-forest.png"
+    },
+    {
+      "id": "set-dune",
+      "name": "Conjunto 'Dune'",
+      "price": 49.9,
+      "desc": "Areia & terracota minimal.",
+      "style": "Dono & Cão",
+      "image": "assets/img/set-dune.png"
+    },
+    {
+      "id": "set-vine",
+      "name": "Conjunto 'Vine'",
+      "price": 59.9,
+      "desc": "Edição premium com gravação.",
+      "style": "Dono & Cão",
+      "image": "assets/img/set-vine.png"
+    }
+  ],
+  "Pulseiras": [
+    {
+      "id": "brc-lucky",
+      "name": "Pulseira 'Lucky Paw'",
+      "price": 14.9,
+      "desc": "Talismã boho para donos.",
+      "style": "Bracelets",
+      "image": "assets/img/brc-lucky.png"
+    },
+    {
+      "id": "brc-muse",
+      "name": "Pulseira 'Muse'",
+      "price": 14.9,
+      "desc": "Leve, ajustável e comfy.",
+      "style": "Bracelets",
+      "image": "assets/img/brc-muse.png"
+    },
+    {
+      "id": "brc-wild",
+      "name": "Pulseira 'Wild Heart'",
+      "price": 14.9,
+      "desc": "Boho com atitude.",
+      "style": "Bracelets",
+      "image": "assets/img/brc-wild.png"
+    },
+    {
+      "id": "brc-bond",
+      "name": "Pulseira 'Bond'",
+      "price": 16.9,
+      "desc": "Com gravação inicial.",
+      "style": "Bracelets",
+      "image": "assets/img/brc-bond.png"
+    }
+  ]
+}
